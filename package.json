@@ -1,0 +1,5 @@
+{
+  "name": "hovuf",
+  "version": "0.1.0",
+  "description": "Range step checks for cron schedules (typescript, single file, no dependencies)"
+}
