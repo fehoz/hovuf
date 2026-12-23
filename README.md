@@ -1,8 +1,8 @@
 # hovuf
 
-Need range step for cron schedules without pulling in a framework? hovuf does that one job in plain TypeScript.
+The hovuf CLI is a lightweight TS validator for crontab interval values such as */5, with zero third-party libraries.
 
-Range step checks for cron schedules (typescript, single file, no dependencies)
+Crontab interval syntax validator (TS, one source, nothing extra to install)
 
 ## Docs
 
